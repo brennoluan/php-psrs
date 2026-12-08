@@ -1,0 +1,26 @@
+{
+    "name": "php-standards/psr-16",
+    "description": "Documentação e implementações práticas da PSR-16: Simple Cache.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "psr/clock": "^1.0",
+        "psr/simple-cache": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr16\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr16\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/simple_key_value_cache.php",
+        "intermediate": "@php examples/intermediate/rate_limiter_cache.php",
+        "advanced": "@php examples/advanced/file_and_memory_cache.php"
+    }
+}
