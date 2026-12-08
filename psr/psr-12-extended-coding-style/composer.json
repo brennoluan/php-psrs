@@ -1,0 +1,22 @@
+{
+    "name": "php-standards/psr-12",
+    "description": "Documentação e exemplos práticos da PSR-12: Extended Coding Style Guide.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr12\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr12\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/formatted_service.php"
+    }
+}
