@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-18",
+    "name": "php-psrs/psr-18",
     "description": "Documentação e implementações práticas da PSR-18: HTTP Client.",
     "type": "library",
     "license": "MIT",

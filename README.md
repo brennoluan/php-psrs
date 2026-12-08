@@ -1,4 +1,4 @@
-# PHP Standards — PSR na Prática (`php-standards`)
+# PHP Standards — PSR na Prática (`php-psrs`)
 
 Documentação técnica completa, exemplos executáveis progressivos e testes automatizados de **todas as 23 PHP Standards Recommendations (PSRs)** publicadas pelo [PHP-FIG (PHP Framework Interop Group)](https://www.php-fig.org/psr/), desenvolvidos em **PHP 8.5** sem acoplamento a frameworks.
 
@@ -19,8 +19,8 @@ Documentação técnica completa, exemplos executáveis progressivos e testes au
 ## Como Instalar
 
 ```bash
-git clone https://github.com/<seu-usuario>/php-standards.git
-cd php-standards
+git clone https://github.com/<seu-usuario>/php-psrs.git
+cd php-psrs
 composer install
 ```
 

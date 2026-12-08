@@ -28,7 +28,7 @@ foreach ($factories as $label => $factory) {
     );
 
     $request = $factory
-        ->createServerRequest('GET', 'https://api.php-standards.org/v1/profile')
+        ->createServerRequest('GET', 'https://api.php-psrs.org/v1/profile')
         ->withHeader('Authorization', 'Bearer secret-2026');
 
     $response = $pipeline->handle($request);

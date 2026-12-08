@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-12",
+    "name": "php-psrs/psr-12",
     "description": "Documentação e exemplos práticos da PSR-12: Extended Coding Style Guide.",
     "type": "library",
     "license": "MIT",

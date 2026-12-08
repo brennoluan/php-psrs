@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-20",
+    "name": "php-psrs/psr-20",
     "description": "Documentação e implementações práticas da PSR-20: Clock.",
     "type": "library",
     "license": "MIT",

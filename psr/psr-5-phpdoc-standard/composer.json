@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-5",
+    "name": "php-psrs/psr-5",
     "description": "Documentação e exemplos da proposta PSR-5: PHPDoc Standard (Status: Draft).",
     "type": "library",
     "license": "MIT",

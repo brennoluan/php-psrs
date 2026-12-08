@@ -8,7 +8,7 @@ use Psr17\Implementations\HttpFactory;
 
 $factory = new HttpFactory();
 
-$uri = $factory->createUri('https://api.php-standards.org/v1/psrs?status=accepted');
+$uri = $factory->createUri('https://api.php-psrs.org/v1/psrs?status=accepted');
 $request = $factory->createRequest('GET', $uri)->withHeader('Accept', 'application/json');
 $response = $factory->createResponse(200)
     ->withHeader('Content-Type', 'application/json')

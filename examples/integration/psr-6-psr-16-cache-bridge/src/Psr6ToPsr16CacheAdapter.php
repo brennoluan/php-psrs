@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpStandards\Integration\CacheBridge;
+namespace PhpPsrs\Integration\CacheBridge;
 
 use DateInterval;
 use Psr\Cache\CacheItemPoolInterface;

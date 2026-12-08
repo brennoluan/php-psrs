@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-3",
+    "name": "php-psrs/psr-3",
     "description": "Documentação e implementações práticas da PSR-3: Logger Interface.",
     "type": "library",
     "license": "MIT",

@@ -17,10 +17,10 @@ $monolog->pushProcessor(new PsrLogMessageProcessor());
 $monolog->pushHandler(new StreamHandler('php://stdout', Level::Debug));
 
 $users = [
-    'dev@php-standards.org' => password_hash('php85-rocks', PASSWORD_BCRYPT),
+    'dev@php-psrs.org' => password_hash('php85-rocks', PASSWORD_BCRYPT),
 ];
 
 $auth = new AuthenticationService($users, $monolog);
 
-$auth->authenticate('dev@php-standards.org', 'wrong-pass');
-$auth->authenticate('dev@php-standards.org', 'php85-rocks');
+$auth->authenticate('dev@php-psrs.org', 'wrong-pass');
+$auth->authenticate('dev@php-psrs.org', 'php85-rocks');

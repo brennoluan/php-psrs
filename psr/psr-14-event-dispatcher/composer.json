@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-14",
+    "name": "php-psrs/psr-14",
     "description": "Documentação e implementações práticas da PSR-14: Event Dispatcher.",
     "type": "library",
     "license": "MIT",

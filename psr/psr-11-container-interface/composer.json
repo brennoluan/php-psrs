@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-11",
+    "name": "php-psrs/psr-11",
     "description": "Documentação e implementações práticas da PSR-11: Container Interface.",
     "type": "library",
     "license": "MIT",

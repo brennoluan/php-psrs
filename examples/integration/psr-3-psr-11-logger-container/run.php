@@ -26,7 +26,7 @@ $container->set(
         $logger = $c->get(LoggerInterface::class);
 
         return new AuthenticationService(
-            ['admin@php-standards.org' => password_hash('php85', PASSWORD_BCRYPT)],
+            ['admin@php-psrs.org' => password_hash('php85', PASSWORD_BCRYPT)],
             $logger,
         );
     },
@@ -34,5 +34,5 @@ $container->set(
 
 /** @var AuthenticationService $auth */
 $auth = $container->get(AuthenticationService::class);
-$auth->authenticate('admin@php-standards.org', 'wrong');
-$auth->authenticate('admin@php-standards.org', 'php85');
+$auth->authenticate('admin@php-psrs.org', 'wrong');
+$auth->authenticate('admin@php-psrs.org', 'php85');

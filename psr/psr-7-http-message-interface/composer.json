@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-7",
+    "name": "php-psrs/psr-7",
     "description": "Documentação e implementações práticas da PSR-7: HTTP Message Interface.",
     "type": "library",
     "license": "MIT",

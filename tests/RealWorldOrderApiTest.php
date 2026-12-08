@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace PhpStandards\Tests;
+namespace PhpPsrs\Tests;
 
-use PhpStandards\RealWorld\OrderApi\OrderApiApplication;
+use PhpPsrs\RealWorld\OrderApi\OrderApiApplication;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Server\RequestHandlerInterface;
 use Psr\Log\LogLevel;

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhpStandards\RealWorld\OrderApi;
+namespace PhpPsrs\RealWorld\OrderApi;
 
 use DateTimeImmutable;
 use Psr\Clock\ClockInterface;

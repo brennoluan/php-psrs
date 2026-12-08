@@ -10,7 +10,7 @@ use Psr13\Implementations\Link;
 
 $provider = (new GenericLinkProvider())
     ->withLink((new Link('preload', '/assets/app.css'))->withAttribute('as', 'style'))
-    ->withLink((new Link('canonical', 'https://php-standards.org/psr/13')));
+    ->withLink((new Link('canonical', 'https://php-psrs.org/psr/13')));
 
 $serializer = new LinkHeaderSerializer();
 

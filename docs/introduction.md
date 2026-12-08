@@ -14,7 +14,7 @@ No ecossistema PHP moderno, bibliotecas, SDKs, microserviços e frameworks conve
 ## Como este repositório está organizado
 
 ```text
-php-standards/
+php-psrs/
 ├── docs/          # Fundamentos do PHP-FIG, matriz de status, compatibilidade e glossário
 ├── psr/           # Documentação e implementações individuais para cada PSR (PSR-0 a PSR-22)
 ├── examples/      # Integrações entre múltiplas PSRs e uma API REST real sem frameworks

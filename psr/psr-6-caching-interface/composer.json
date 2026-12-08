@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-6",
+    "name": "php-psrs/psr-6",
     "description": "Documentação e implementações práticas da PSR-6: Caching Interface.",
     "type": "library",
     "license": "MIT",

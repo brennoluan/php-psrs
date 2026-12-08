@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-15",
+    "name": "php-psrs/psr-15",
     "description": "Documentação e implementações práticas da PSR-15: HTTP Server Request Handlers e Middleware.",
     "type": "library",
     "license": "MIT",

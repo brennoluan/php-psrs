@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-13",
+    "name": "php-psrs/psr-13",
     "description": "Documentação e implementações práticas da PSR-13: Hypermedia Links.",
     "type": "library",
     "license": "MIT",

@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace PhpStandards\Tests;
+namespace PhpPsrs\Tests;
 
 use DateInterval;
 use Nyholm\Psr7\Factory\Psr17Factory;
-use PhpStandards\Integration\CacheBridge\Psr6ToPsr16CacheAdapter;
+use PhpPsrs\Integration\CacheBridge\Psr6ToPsr16CacheAdapter;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use Psr\Log\LogLevel;

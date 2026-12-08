@@ -7,7 +7,7 @@ require_once dirname(__DIR__, 4) . '/vendor/autoload.php';
 use Psr16\Examples\ApiRateLimiter;
 use Psr16\Implementations\FileSimpleCache;
 
-$cacheDir = sys_get_temp_dir() . '/php-standards-psr16-demo-' . getmypid();
+$cacheDir = sys_get_temp_dir() . '/php-psrs-psr16-demo-' . getmypid();
 $fileCache = new FileSimpleCache($cacheDir);
 
 try {

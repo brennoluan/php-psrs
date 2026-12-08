@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 require_once dirname(__DIR__, 3) . '/vendor/autoload.php';
 
-use PhpStandards\RealWorld\OrderApi\OrderApiApplication;
+use PhpPsrs\RealWorld\OrderApi\OrderApiApplication;
 use Psr\Http\Server\RequestHandlerInterface;
 use Psr17\Implementations\HttpFactory;
 use Psr20\Implementations\FrozenClock;

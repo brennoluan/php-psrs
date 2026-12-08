@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 require_once dirname(__DIR__, 3) . '/vendor/autoload.php';
 
-use PhpStandards\Integration\CacheBridge\Psr6ToPsr16CacheAdapter;
+use PhpPsrs\Integration\CacheBridge\Psr6ToPsr16CacheAdapter;
 use Psr16\Examples\ApiRateLimiter;
 use Psr6\Implementations\InMemoryCachePool;
 

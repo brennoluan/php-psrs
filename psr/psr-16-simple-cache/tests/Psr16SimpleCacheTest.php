@@ -47,7 +47,7 @@ final class Psr16SimpleCacheTest extends TestCase
 
     public function testFileSimpleCachePersistsAndExpiresEntries(): void
     {
-        $dir = sys_get_temp_dir() . '/php-standards-psr16-test-' . uniqid('', true);
+        $dir = sys_get_temp_dir() . '/php-psrs-psr16-test-' . uniqid('', true);
         $clock = FrozenClock::fromString('2026-12-08T15:00:00+00:00');
         $cache = new FileSimpleCache($dir, $clock);
 

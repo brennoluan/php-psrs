@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-17",
+    "name": "php-psrs/psr-17",
     "description": "Documentação e implementações práticas da PSR-17: HTTP Factories.",
     "type": "library",
     "license": "MIT",

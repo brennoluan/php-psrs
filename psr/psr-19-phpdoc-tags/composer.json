@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-19",
+    "name": "php-psrs/psr-19",
     "description": "Documentação e exemplos da proposta PSR-19: PHPDoc tags (Status: Draft).",
     "type": "library",
     "license": "MIT",

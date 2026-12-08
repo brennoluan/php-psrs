@@ -7,7 +7,7 @@ namespace Psr11\Examples;
 final readonly class SmtpMailer implements MailerInterface
 {
     public function __construct(
-        private string $host = 'smtp.php-standards.local',
+        private string $host = 'smtp.php-psrs.local',
     ) {
     }
 

@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-16",
+    "name": "php-psrs/psr-16",
     "description": "Documentação e implementações práticas da PSR-16: Simple Cache.",
     "type": "library",
     "license": "MIT",

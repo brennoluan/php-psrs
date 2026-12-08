@@ -1,5 +1,5 @@
 {
-    "name": "php-standards/psr-4",
+    "name": "php-psrs/psr-4",
     "description": "Documentação e implementações práticas da PSR-4: Autoloading Standard.",
     "type": "library",
     "license": "MIT",
