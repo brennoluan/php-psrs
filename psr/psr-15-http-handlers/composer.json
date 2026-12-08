@@ -1,0 +1,28 @@
+{
+    "name": "php-standards/psr-15",
+    "description": "Documentação e implementações práticas da PSR-15: HTTP Server Request Handlers e Middleware.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "psr/http-factory": "^1.1",
+        "psr/http-message": "^2.0",
+        "psr/http-server-handler": "^1.0",
+        "psr/http-server-middleware": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr15\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr15\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/single_handler.php",
+        "intermediate": "@php examples/intermediate/auth_middleware_stack.php",
+        "advanced": "@php examples/advanced/error_and_timing_pipeline.php"
+    }
+}
