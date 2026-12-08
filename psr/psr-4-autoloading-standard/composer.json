@@ -1,0 +1,23 @@
+{
+    "name": "php-standards/psr-4",
+    "description": "Documentação e implementações práticas da PSR-4: Autoloading Standard.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr4\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr4\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/custom_autoloader.php",
+        "intermediate": "@php examples/intermediate/multi_prefix_loader.php"
+    }
+}
