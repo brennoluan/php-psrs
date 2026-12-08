@@ -1,0 +1,14 @@
+{
+    "name": "php-standards/psr-2",
+    "description": "Documentação histórica da PSR-2: Coding Style Guide (Deprecated — substituída pela PSR-12).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr2\\": "src/"
+        }
+    }
+}
