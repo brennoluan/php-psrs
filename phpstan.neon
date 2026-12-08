@@ -1,0 +1,9 @@
+parameters:
+    level: 9
+    paths:
+        - psr
+        - examples
+        - tests
+    excludePaths:
+        - psr/*/vendor/*
+    treatPhpDocTypesAsCertain: false

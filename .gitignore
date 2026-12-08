@@ -1,0 +1,11 @@
+/vendor/
+/psr/*/vendor/
+/composer.lock
+/psr/*/composer.lock
+/.phpunit.cache/
+/.php-cs-fixer.cache
+/var/
+*.log
+.DS_Store
+.idea/
+.vscode/
