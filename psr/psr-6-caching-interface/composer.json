@@ -1,0 +1,26 @@
+{
+    "name": "php-standards/psr-6",
+    "description": "Documentação e implementações práticas da PSR-6: Caching Interface.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "psr/cache": "^3.0",
+        "psr/clock": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr6\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr6\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/in_memory_pool.php",
+        "intermediate": "@php examples/intermediate/deferred_batch_cache.php",
+        "advanced": "@php examples/advanced/catalog_repository_cache.php"
+    }
+}
