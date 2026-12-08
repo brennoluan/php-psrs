@@ -1,0 +1,22 @@
+{
+    "name": "php-standards/psr-1",
+    "description": "Documentação e exemplos práticos da PSR-1: Basic Coding Standard.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr1\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr1\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "demo": "@php examples/basic/conventions_demo.php"
+    }
+}
