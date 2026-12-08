@@ -1,0 +1,22 @@
+{
+    "name": "php-standards/psr-0",
+    "description": "Documentação histórica e demonstração didática da PSR-0 (Deprecated — substituída pela PSR-4).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr0\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr0\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "demo": "@php examples/basic/legacy_autoload_demo.php"
+    }
+}
