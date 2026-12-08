@@ -35,7 +35,8 @@
     },
     "autoload": {
         "psr-4": {
-            "PhpStandards\\Examples\\": "examples/",
+            "PhpStandards\\Integration\\CacheBridge\\": "examples/integration/psr-6-psr-16-cache-bridge/src/",
+            "PhpStandards\\RealWorld\\OrderApi\\": "examples/real-world/order-api/src/",
             "Psr0\\": "psr/psr-0-autoloading-standard/src/",
             "Psr1\\": "psr/psr-1-basic-coding-standard/src/",
             "Psr2\\": "psr/psr-2-coding-style-guide/src/",
