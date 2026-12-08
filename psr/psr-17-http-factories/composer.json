@@ -1,0 +1,27 @@
+{
+    "name": "php-standards/psr-17",
+    "description": "Documentação e implementações práticas da PSR-17: HTTP Factories.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "nyholm/psr7": "^1.8",
+        "psr/http-factory": "^1.1",
+        "psr/http-message": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr17\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr17\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/create_http_objects.php",
+        "intermediate": "@php examples/intermediate/response_builder_service.php",
+        "advanced": "@php examples/advanced/nyholm_factory_swap.php"
+    }
+}
