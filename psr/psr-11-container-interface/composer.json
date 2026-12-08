@@ -1,0 +1,25 @@
+{
+    "name": "php-standards/psr-11",
+    "description": "Documentação e implementações práticas da PSR-11: Container Interface.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "psr/container": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr11\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr11\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/service_container.php",
+        "intermediate": "@php examples/intermediate/autowiring_container.php",
+        "advanced": "@php examples/advanced/modular_application_bootstrap.php"
+    }
+}
