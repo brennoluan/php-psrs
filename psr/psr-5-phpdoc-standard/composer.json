@@ -1,0 +1,14 @@
+{
+    "name": "php-standards/psr-5",
+    "description": "Documentação e exemplos da proposta PSR-5: PHPDoc Standard (Status: Draft).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr5\\": "src/"
+        }
+    }
+}
