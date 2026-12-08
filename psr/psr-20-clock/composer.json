@@ -1,0 +1,25 @@
+{
+    "name": "php-standards/psr-20",
+    "description": "Documentação e implementações práticas da PSR-20: Clock.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.5",
+        "psr/clock": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psr20\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Psr20\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "basic": "@php examples/basic/system_vs_frozen_clock.php",
+        "intermediate": "@php examples/intermediate/token_expiration_service.php",
+        "advanced": "@php examples/advanced/subscription_billing_clock.php"
+    }
+}
